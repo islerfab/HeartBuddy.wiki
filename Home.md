@@ -1,4 +1,4 @@
-Markup language explanation:[Link](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+Markup language explanation: [Link](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
 # TODO
 ## Startup page (done by caregivers)
